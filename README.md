@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Tomás Orsolini 👋
 
-<!--
-**TomasOrsolini/TomasOrsolini** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Systems Engineering Student 
 
-Here are some ideas to get you started:
+I'm passionate about software development, data analysis and building systems that help organizations make better decisions through technology and data.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Tech Stack
+
+**Languages**
+- C#
+- Python
+- SQL
+
+**Data & BI**
+- Excel
+- Power BI
+- Data analysis
+
+**Tools**
+- Git
+- Visual Studio
+- VS Code
+
+---
+
+## 📫 Contact
+
+Email: t.orsolini10@hotmail.com  
+LinkedIn: www.linkedin.com/in/tomas-orsolini
